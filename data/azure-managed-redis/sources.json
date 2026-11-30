@@ -1,7 +1,7 @@
 {
   "azure-managed-redis-whats-new": {
-    "error": "azure-managed-redis-whats-new: two fetches differ (1cb1fbd9ac2e != ceb089a2ae7c); output is not stable",
-    "items": 0,
+    "error": "",
+    "items": 19,
     "url": "https://learn.microsoft.com/en-us/azure/redis/whats-new"
   }
 }
